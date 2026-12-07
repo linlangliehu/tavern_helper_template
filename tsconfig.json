@@ -11,9 +11,13 @@
     ],
     "target": "ESNext",
     "module": "ESNext",
+    "rootDir": ".",
     "outDir": "dist",
+<<<<<<< HEAD
     "baseUrl": ".",
     "ignoreDeprecations": "5.0",
+=======
+>>>>>>> e597dbe117d70b26fa3e14543f67f06e28a2e0d2
     "paths": {
       "@util/*": [
         "./util/*"
