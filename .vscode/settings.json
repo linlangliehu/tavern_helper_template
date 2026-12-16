@@ -44,8 +44,12 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[yaml]": {
+<<<<<<< HEAD
     "editor.defaultFormatter": "redhat.vscode-yaml",
     "editor.formatOnSave": false
+=======
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+>>>>>>> dad016e2cc207bf2c1b828b30b83f1a7d13469fb
   },
   "[vue]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
